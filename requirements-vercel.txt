@@ -1,0 +1,5 @@
+# Vercel Python Serverless Functions requirements
+# 只包含 API 函数需要的依赖
+
+# No external dependencies needed
+# 使用 Python 标准库即可
